@@ -6,6 +6,7 @@
 
 #### Table of contents
 
-- [Storyboard](https://github.com/achivaq01/Projecte_APP/wiki/Storyboard)
+- [About Us](about_us)
+- [Crazy Server APP Storyboard](https://github.com/achivaq01/Projecte_APP/wiki/Storyboard)
 
 ***
